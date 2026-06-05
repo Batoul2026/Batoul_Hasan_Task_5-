@@ -5,11 +5,11 @@
 // Input: "javascript"
 // Output: "tpircsavaj"
 function Reversed(name) {
-    let result = "";
+    let result = ""
     for (let i = name.length - 1; i >= 0; i--) {
-        result = result + name[i];
+        result = result + name[i]
     }
-    return result;
+    return result
 }
 console.log(Reversed("javascript"))
 
